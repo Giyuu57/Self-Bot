@@ -14,7 +14,7 @@ function setupEventHandlers(client, pgClient) {
             activities: [{
                 name: 'Music😼',
                 type: ActivityType.Streaming,
-                url: 'https://twitch.tv/smoothlikemeow'
+                url: 'muahhaha'
             }],
             status: 'online'
         });
